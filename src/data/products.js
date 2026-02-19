@@ -1,0 +1,173 @@
+const products = [
+  // ELECTRONICS
+  {
+    id: 1,
+    name: "Noise Cancel Headphones",
+    price: 2499,
+    category: "Electronics",
+    image: "https://i.pinimg.com/736x/2a/4e/f7/2a4ef7c890a4078e0d4c9b27248f7c7e.jpg",
+    description: "Premium wireless headphones with active noise cancellation and 40h battery life.",
+  },
+  {
+    id: 2,
+    name: "Ultra Smart Watch v2",
+    price: 3999,
+    category: "Electronics",
+    image: "https://i.pinimg.com/1200x/6b/78/a7/6b78a78ca64432a7146f9af16557e145.jpg",
+    description: "AMOLED display, GPS tracking, and blood oxygen monitoring in a sleek metal body.",
+  },
+  {
+    id: 3,
+    name: "Portable BT Speaker",
+    price: 1299,
+    category: "Electronics",
+    image: "https://i.pinimg.com/736x/32/4f/02/324f02b0d63a3a8f1ec4d52d5deefd69.jpg",
+    description: "IPX7 waterproof rating with deep bass. Perfect for pool parties and hiking.",
+  },
+  {
+    id: 4,
+    name: "Mechanical Keyboard",
+    price: 4500,
+    category: "Electronics",
+    image: "https://i.pinimg.com/736x/bc/ab/3f/bcab3fa06ecf97a4457de5c7bf62f6ba.jpg",
+    description: "RGB backlit mechanical keyboard with blue switches for a tactile typing experience.",
+  },
+  {
+    id: 5,
+    name: "Ergonomic Gaming Mouse",
+    price: 899,
+    category: "Electronics",
+    image: "https://i.pinimg.com/1200x/c1/34/05/c134057963b936ac3faf851bd6db7c97.jpg",
+    description: "6 programmable buttons with adjustable DPI up to 12000 for precision gaming.",
+  },
+
+  // FASHION
+  {
+    id: 6,
+    name: "Classic Leather Backpack",
+    price: 2199,
+    category: "Fashion",
+    image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&q=80",
+    description: "Handcrafted genuine leather backpack with a 15-inch laptop compartment.",
+  },
+  {
+    id: 7,
+    name: "Swift Running Shoes",
+    price: 3299,
+    category: "Fashion",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80",
+    description: "Breathable mesh upper with cloud-foam cushioning for maximum comfort.",
+  },
+  {
+    id: 8,
+    name: "Denim Jacket",
+    price: 1899,
+    category: "Fashion",
+    image: "https://i.pinimg.com/736x/9b/0c/e8/9b0ce89353b3a584a12b02bdba595793.jpg",
+    description: "Classic blue denim jacket with a modern slim-fit cut. Durable and stylish.",
+  },
+  {
+    id: 9,
+    name: "Minimalist Analog Watch",
+    price: 1499,
+    category: "Fashion",
+    image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500&q=80",
+    description: "Elegant silver dial with a genuine black leather strap for formal occasions.",
+  },
+  {
+    id: 10,
+    name: "Polarized Sunglasses",
+    price: 950,
+    category: "Fashion",
+    image: "https://i.pinimg.com/1200x/bb/dc/2e/bbdc2e00f47eba1f599f7a416843e513.jpg",
+    description: "UV400 protection with lightweight frames for daily outdoor use.",
+  },
+
+  // HOME & KITCHEN
+  {
+    id: 11,
+    name: "Smart Coffee Maker",
+    price: 5499,
+    category: "Home",
+    image: "http://i.pinimg.com/736x/f7/56/08/f756088dd7826c30ec6ef80a8aa622f7.jpg",
+    description: "Programmable espresso machine with a built-in milk frother.",
+  },
+  {
+    id: 12,
+    name: "Air Purifier Pro",
+    price: 8999,
+    category: "Home",
+    image: "https://i.pinimg.com/1200x/0b/bb/70/0bbb70e257a96d3e502b6002bd0b5105.jpg",
+    description: "HEPA filter that removes 99.9% of dust and allergens from your room.",
+  },
+  {
+    id: 13,
+    name: "Non-Stick Cookware Set",
+    price: 2599,
+    category: "Home",
+    image: "https://i.pinimg.com/736x/19/20/7c/19207c94786652f6dca68b2cbf177ada.jpg",
+    description: "5-piece granite finish induction base set for healthy, oil-free cooking.",
+  },
+  {
+    id: 14,
+    name: "Modern Ceramic Lamp",
+    price: 1200,
+    category: "Home",
+    image: "https://i.pinimg.com/1200x/92/b1/c3/92b1c3770638c1f1d110b87f4aa053a7.jpg",
+    description: "Warm LED lamp with a ceramic base to elevate your bedside decor.",
+  },
+
+  // GROOMING & HEALTH
+  {
+    id: 15,
+    name: "Electric Beard Trimmer",
+    price: 1799,
+    category: "Grooming",
+    image: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=500&q=80",
+    description: "Cordless trimmer with 20 length settings and self-sharpening blades.",
+  },
+  {
+    id: 16,
+    name: "Yoga Mat (6mm)",
+    price: 699,
+    category: "Sports",
+    image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&q=80",
+    description: "Anti-skid TPE material with extra cushioning for joints during exercise.",
+  },
+  {
+    id: 17,
+    name: "Adjustable Dumbbell Set",
+    price: 4999,
+    category: "Sports",
+    image: "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=500&q=80",
+    description: "Set of two dumbbells with adjustable weights from 2kg to 10kg.",
+  },
+
+  // ACCESSORIES
+  {
+    id: 18,
+    name: "Travel Power Bank",
+    price: 1599,
+    category: "Electronics",
+    image: "https://i.pinimg.com/736x/bd/0a/11/bd0a11c3dd6c7e9697bcde4fb64997ba.jpg",
+    description: "20,000mAh capacity with 22.5W fast charging and dual output.",
+  },
+  {
+    id: 19,
+    name: "Laptop Stand",
+    price: 750,
+    category: "Electronics",
+    image: "https://i.pinimg.com/1200x/d5/79/40/d57940edc1f1cad290ee37c075ec1694.jpg",
+    description: "Foldable aluminum stand to improve posture and laptop cooling.",
+  },
+  {
+    id: 20,
+    name: "Stainless Steel Bottle",
+    price: 550,
+    category: "Home",
+    image: "https://i.pinimg.com/1200x/fa/3d/53/fa3d537baf7a66ae7226397d4ee3e832.jpg",
+    description: "Insulated water bottle that keeps drinks cold for 24 hours.",
+  },
+];
+
+export default products;
